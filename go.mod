@@ -2,7 +2,7 @@ module github.com/data-catering/insta-infra/v2
 
 go 1.25.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require github.com/stretchr/testify v1.12.1
 
